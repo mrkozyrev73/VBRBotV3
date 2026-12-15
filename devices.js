@@ -386,7 +386,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~30 600 ₽",
     "url": "https://trendvision.ru/products/trendvision-drivecam-real-4k-gps-2ch/",
-    "market_url": "https://market.yandex.ru/cc/A97oAp",
+    "market_url": "https://market.yandex.ru/cc/BppoFG",
     "photo": null,
     "image": "assets/devices/trendvision-drivecam-real-4k-gps.webp",
     "specs": {
@@ -1090,7 +1090,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~5 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-victory/",
-    "market_url": "https://market.yandex.ru/cc/A4YsRE",
+    "market_url": "https://market.yandex.ru/cc/BpppB9",
     "photo": "https://trendvision.ru/uploads/viktori_2_2_0fbe0f848e.jpg",
     "image": "assets/devices/trendvision-victory.webp",
     "specs": {
@@ -1132,7 +1132,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~6 490 ₽",
     "url": "https://trendvision.ru/products/trendvision-victory-dual/",
-    "market_url": "https://market.yandex.ru/cc/A4Ysqs",
+    "market_url": "https://market.yandex.ru/cc/BpppN9",
     "photo": null,
     "image": "assets/devices/trendvision-victory-dual.webp",
     "specs": {
@@ -1174,7 +1174,7 @@ window.DEVICES = [
     "gps": "GPS встроенный",
     "price": "~12 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-proof-ultra/",
-    "market_url": "https://market.yandex.ru/cc/A4XBVp",
+    "market_url": "https://market.yandex.ru/cc/BpppkM",
     "photo": null,
     "image": "assets/devices/trendvision-proof-ultra.webp",
     "specs": {
@@ -1355,7 +1355,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~9 800 ₽",
     "url": "https://trendvision.ru/products/trendvision-bullet/",
-    "market_url": "https://market.yandex.ru/cc/AARJv5",
+    "market_url": "https://market.yandex.ru/cc/BppkxT",
     "photo": null,
     "image": "assets/devices/trendvision-bullet.webp",
     "specs": {
@@ -1398,7 +1398,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~9 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-proof-pro/",
-    "market_url": "https://market.yandex.ru/cc/A4X7gs",
+    "market_url": "https://market.yandex.ru/cc/BpppYp",
     "photo": null,
     "image": "assets/devices/trendvision-proof-pro.webp",
     "specs": {
@@ -1787,7 +1787,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~6 490 ₽",
     "url": "https://trendvision.ru/products/trendvision-prime/",
-    "market_url": "https://market.yandex.ru/cc/A4YnET",
+    "market_url": "https://market.yandex.ru/cc/BppnPh",
     "photo": null,
     "image": "assets/devices/trendvision-prime.webp",
     "specs": {
@@ -1941,7 +1941,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~32 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-hybrid-signature-real-4k/",
-    "market_url": "https://market.yandex.ru/cc/A4ZK2s",
+    "market_url": "https://market.yandex.ru/cc/BppkaN",
     "photo": "https://trendvision.ru/uploads/TrendVision_Hybrid_Signature_Real_4_K_top_photo_7_2dde630e95.png",
     "image": "assets/devices/trendvision-hybrid-signature-real-4k.webp",
     "specs": {
@@ -2255,7 +2255,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~22 490 ₽",
     "url": "https://trendvision.ru/products/trendvision-hybrid-signature-evo-wi-2ch/",
-    "market_url": "https://market.yandex.ru/cc/A4ZH9s",
+    "market_url": "https://market.yandex.ru/cc/BppmUV",
     "photo": "https://trendvision.ru/uploads/TrendVision_Hybrid_Signature_EVO_Wi_10_48e6ef641a.jpg",
     "image": "assets/devices/trendvision-hybrid-signature-evo-wi-2ch.webp",
     "specs": {
@@ -2302,7 +2302,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~24 490 ₽",
     "url": "https://trendvision.ru/products/trendvision-hybrid-signature-evo-pro/",
-    "market_url": "https://market.yandex.ru/cc/A4ZG8G",
+    "market_url": "https://market.yandex.ru/cc/BppkjH",
     "photo": "https://trendvision.ru/uploads/d622aad00e2a72bdda364059a2188895_ba1733cc7a.png",
     "image": "assets/devices/trendvision-hybrid-signature-evo-pro.webp",
     "specs": {
@@ -2349,7 +2349,7 @@ window.DEVICES = [
     "gps": "GPS встроенный",
     "price": "~16 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-online-air-4g/",
-    "market_url": "https://market.yandex.ru/cc/A4WiSU",
+    "market_url": "https://market.yandex.ru/cc/BppnkK",
     "photo": "https://trendvision.ru/uploads/fotka_32_5cb94f6502.jpg",
     "image": "assets/devices/trendvision-online-air-4g.webp",
     "specs": {
@@ -2429,6 +2429,7 @@ window.DEVICES = [
     "screen": "без экрана",
     "gps": "нет",
     "price": "~5 990 ₽",
+    "market_url": "https://market.yandex.ru/cc/BppMZy",
     "url": "https://iboxstore.ru/catalog/videoregistratory/videoregistrator-ibox-epic-wifi-dual/",
     "photo": null,
     "image": "assets/devices/ibox-epic-wifi-dual.webp",
@@ -2542,7 +2543,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~13 990 ₽",
     "url": "https://iboxstore.ru/catalog/videoregistratory/videoregistrator-gps-informer-ibox-roadscan-4k-gps/",
-    "market_url": "https://market.yandex.ru/cc/A97Mcq",
+    "market_url": "https://market.yandex.ru/cc/BppK9F",
     "photo": null,
     "image": "assets/devices/ibox-roadscan-4k-gps.webp",
     "specs": {
@@ -2619,7 +2620,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~19 299 ₽",
     "url": "https://iboxstore.ru/catalog/kombo-ustroystva/videoregistrator-s-signaturnym-radar-detektorom-ibox-icon-2-laservision/",
-    "market_url": "https://market.yandex.ru/cc/A4WJHd",
+    "market_url": "https://market.yandex.ru/cc/BppJbi",
     "photo": null,
     "image": "assets/devices/ibox-icon-2-laservision-wifi.webp",
     "specs": {
@@ -2658,7 +2659,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~17 990 ₽",
     "url": "https://iboxstore.ru/catalog/kombo-ustroystva/videoregistrator-s-signaturnym-radar-detektorom-ibox-alta-laserscan-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4YeAK",
+    "market_url": "https://market.yandex.ru/cc/BpoRUW",
     "photo": "https://s3.regru.cloud/iboxstore-upload/resize_cache/340561/f6e5b326a22b0348aad67cbb31d5615d/iblock/cea/cea2e80fb46cfdccd21971afd8614a1f/iBOX_Alta_WiFi.jpg",
     "image": "assets/devices/ibox-alta-laserscan-wifi.webp",
     "specs": {
@@ -2696,6 +2697,7 @@ window.DEVICES = [
     "screen": "3\" IPS",
     "gps": "GPS + ГЛОНАСС",
     "price": "~24 999 ₽",
+    "market_url": "https://market.yandex.ru/cc/BppMDu",
     "url": "https://iboxstore.ru/catalog/kombo-ustroystva/videoregistrator-s-signaturnym-radar-detektorom-ibox-f5-pro-4k-laserscan-wifi-signature-dual/",
     "photo": null,
     "image": "assets/devices/ibox-f5-pro-4k-laserscan-wifi.webp",
@@ -2735,6 +2737,7 @@ window.DEVICES = [
     "screen": "3\" IPS",
     "gps": "нет",
     "price": "~5 599 ₽",
+    "market_url": "https://market.yandex.ru/cc/BppPXJ",
     "url": "https://iboxstore.ru/catalog/videoregistratory/videoregistrator-ibox-alpha-wifi/",
     "photo": null,
     "image": "assets/devices/ibox-alpha-wifi.webp",
@@ -2811,7 +2814,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~13 499 ₽",
     "url": "https://iboxstore.ru/catalog/videoregistratory/",
-    "market_url": "https://market.yandex.ru/cc/A4WQvE",
+    "market_url": "https://market.yandex.ru/cc/BppRSh",
     "photo": null,
     "image": "assets/devices/ibox-roadscan-2k.webp",
     "specs": {
@@ -3042,7 +3045,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~19 399 ₽",
     "url": "https://iboxstore.ru/catalog/kombo-ustroystva/videoregistrator-s-signaturnym-radar-detektorom-ibox-evo-laservision-wifi-signature-dual/",
-    "market_url": "https://market.yandex.ru/cc/A4Yfms",
+    "market_url": "https://market.yandex.ru/cc/BppNSK",
     "photo": null,
     "image": "assets/devices/ibox-evo.webp",
     "specs": {
@@ -3080,6 +3083,7 @@ window.DEVICES = [
     "screen": "3\" IPS",
     "gps": "GPS + ГЛОНАСС",
     "price": "~24 499 ₽",
+    "market_url": "https://market.yandex.ru/cc/BppNk2",
     "url": "https://iboxstore.ru/catalog/kombo-ustroystva/",
     "photo": null,
     "image": "assets/devices/ibox-evo-4k.webp",
@@ -3232,7 +3236,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~18 999 ₽",
     "url": "https://fujida.su/catalog/gibridy/fujida-karma-one-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4Wrci",
+    "market_url": "https://market.yandex.ru/cc/BppeB9",
     "photo": null,
     "image": "assets/devices/fujida-karma-one-wifi.webp",
     "specs": {
@@ -3270,7 +3274,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~19 999 ₽",
     "url": "https://fujida.su/catalog/gibridy/fujida-karma-pro-s-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4WuCm",
+    "market_url": "https://market.yandex.ru/cc/BppfLe",
     "photo": null,
     "image": "assets/devices/fujida-karma-pro-s-wifi.webp",
     "specs": {
@@ -3308,7 +3312,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~19 999 ₽",
     "url": "https://fujida.su/catalog/gibridy/",
-    "market_url": "https://market.yandex.ru/cc/A4WqiU",
+    "market_url": "https://market.yandex.ru/cc/BppdvA",
     "photo": null,
     "image": "assets/devices/fujida-karma-one-duo-wifi.webp",
     "specs": {
@@ -3383,7 +3387,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~11 999 ₽",
     "url": "https://fujida.su/catalog/informatory/fujida-zoom-hit-s-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4X2mY",
+    "market_url": "https://market.yandex.ru/cc/BppeiA",
     "photo": null,
     "image": "assets/devices/fujida-zoom-hit-s-wifi.webp",
     "specs": {
@@ -3420,7 +3424,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~14 499 ₽",
     "url": "https://fujida.su/catalog/informatory/fujida-zoom-hit-s-duo-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4WxTt",
+    "market_url": "https://market.yandex.ru/cc/Bppes2",
     "photo": null,
     "image": "assets/devices/fujida-zoom-hit-s-duo-wifi.webp",
     "specs": {
@@ -3456,7 +3460,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~13 999 ₽",
     "url": "https://fujida.su/catalog/informatory/fujida-zoom-hit-max-wifi/",
-    "market_url": "https://market.yandex.ru/cc/A4WvtX",
+    "market_url": "https://market.yandex.ru/cc/BppfBX",
     "photo": null,
     "image": "assets/devices/fujida-zoom-hit-max-wifi.webp",
     "specs": {
@@ -3565,7 +3569,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~6 999 ₽",
     "url": "https://fujida.su/catalog/videoregistratory/fujida-zoom-okko/",
-    "market_url": "https://market.yandex.ru/cc/A4X4TY",
+    "market_url": "https://market.yandex.ru/cc/BppeYF",
     "photo": null,
     "image": "assets/devices/fujida-zoom-okko-wifi.webp",
     "specs": {
@@ -3940,7 +3944,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~29 400 ₽",
     "url": "https://trendvision.ru/catalog/",
-    "market_url": "https://market.yandex.ru/cc/A97b3V",
+    "market_url": "https://market.yandex.ru/cc/Bppmn8",
     "photo": null,
     "image": "assets/devices/trendvision-drivecam-real-4k-gps.webp",
     "specs": {
@@ -4966,7 +4970,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~22 650 ₽",
     "url": "https://silverstonef1.ru/product/kombo-ustrojstva/silverstone-f1-hybrid-s-bot-pro-wi-fi-de/",
-    "market_url": "https://market.yandex.ru/cc/A4Z2eA",
+    "market_url": "https://market.yandex.ru/cc/BppjUQ",
     "photo": "https://silverstonef1.ru/wp-content/uploads/2025/09/sbot_pro_wifi_de_01-300x300.jpg",
     "image": "assets/devices/silverstone-f1-hybrid-s-bot-pro-wi-fi-de.webp",
     "specs": {
@@ -5003,7 +5007,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~18 690 ₽",
     "url": "https://silverstonef1.ru/product/kombo-ustrojstva/silverstone-f1-hybrid-uno-sport-4k-wi-fi-lna/",
-    "market_url": "https://market.yandex.ru/cc/A4Z3aE",
+    "market_url": "https://market.yandex.ru/cc/BppjLD",
     "photo": "https://silverstonef1.ru/wp-content/uploads/2023/12/ren_uspwifi_4K_01-300x300.jpg",
     "image": "assets/devices/silverstone-f1-hybrid-uno-sport-4k-wi-fi-lna.webp",
     "specs": {
@@ -5220,7 +5224,7 @@ window.DEVICES = [
     "gps": "GPS встроенный",
     "price": "~9 750 ₽",
     "url": "https://silverstonef1.ru/product/videoregistratory/silverstone-f1-cityscanner-4k/",
-    "market_url": "https://market.yandex.ru/cc/A4Yuq7",
+    "market_url": "https://market.yandex.ru/cc/Bppjcn",
     "photo": "https://silverstonef1.ru/wp-content/uploads/2023/12/cs4k_01_01-300x300.jpg",
     "image": "assets/devices/silverstone-f1-cityscanner-4k.webp",
     "specs": {
@@ -6007,7 +6011,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~14 800 ₽",
     "url": "https://market.navitel.ru/catalog/videoregistratory-i-komboustroystva/videoregistratory/navitel-rs990-gps/",
-    "market_url": "https://market.yandex.ru/cc/AARAJG",
+    "market_url": "https://market.yandex.ru/cc/BppiF7",
     "photo": "https://market.navitel.ru/upload/iblock/33d/k7gkj8fszru7tf6uemx61p08oeg5p8kh.jpg",
     "image": "assets/devices/navitel-rs990-gps.webp",
     "specs": {
@@ -6755,7 +6759,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~17 999 ₽",
     "url": "https://neoline.ru/shop/gibrid-videoregistratora-s-radar-detektorom-neoline-x-cop-citysmart/",
-    "market_url": "https://market.yandex.ru/cc/AFkdYg",
+    "market_url": "https://market.yandex.ru/cc/Bpou8d",
     "photo": "",
     "image": "assets/devices/neoline-x-cop-citysmart.webp",
     "specs": {
@@ -6794,7 +6798,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~27 299 ₽",
     "url": "https://neoline.ru/shop/gibrid-videoregistratora-s-radar-detektorom-neoline-x-cop-roadmaster/",
-    "market_url": "https://market.yandex.ru/cc/A4YUBS",
+    "market_url": "https://market.yandex.ru/cc/BpoywX",
     "photo": "https://static.tildacdn.com/tild6663-3264-4333-a637-633137363835/500x500.png",
     "image": "assets/devices/neoline-x-cop-roadmaster.webp",
     "specs": {
@@ -6830,6 +6834,7 @@ window.DEVICES = [
     "screen": "с экраном",
     "gps": "GPS + ГЛОНАСС",
     "price": "~22 499 ₽",
+    "market_url": "https://market.yandex.ru/cc/BpoLha",
     "url": "https://neoline.ru/shop/signaturnyy-gibrid-neoline-deepscan-wi-fi-black/",
     "photo": "",
     "image": "assets/devices/neoline-deepscan-wi-fi-black.webp",
@@ -6980,6 +6985,7 @@ window.DEVICES = [
     "screen": "с экраном",
     "gps": "GPS + ГЛОНАСС",
     "price": "~13 699 ₽",
+    "market_url": "https://market.yandex.ru/cc/BppG6n",
     "url": "https://neoline.ru/shop/videoregistrator-neoline-g-tech-x64/",
     "photo": "",
     "image": "assets/devices/neoline-g-tech-x64.webp",
@@ -7051,7 +7057,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~4 499 ₽",
     "url": "https://neoline.ru/shop/videoregistrator-neoline-wowcam-2/",
-    "market_url": "https://market.yandex.ru/cc/BdCfHG",
+    "market_url": "https://market.yandex.ru/cc/BppAn6",
     "photo": "https://neoline.ru/upload/iblock/218/gcjk7mq7p9xsk5elqqa19nk6h2wln2kq/1.png",
     "image": "assets/devices/neoline-wowcam-2.webp",
     "specs": {
@@ -7266,7 +7272,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~13 699 ₽",
     "url": "https://neoline.ru/brand/videoregistrator-neoline-argus-4k-wi-fi-white/",
-    "market_url": "https://market.yandex.ru/cc/A4YEod",
+    "market_url": "https://market.yandex.ru/cc/Bpp7ra",
     "photo": "",
     "image": "assets/devices/neoline-argus-4k.webp",
     "specs": {
@@ -7343,7 +7349,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~14 699 ₽",
     "url": "https://neoline.ru/shop/videoregistrator-neoline-smartway-a100/",
-    "market_url": "https://market.yandex.ru/cc/A4YPyt",
+    "market_url": "https://market.yandex.ru/cc/BppEFw",
     "photo": "",
     "image": "assets/devices/neoline-smartway.webp",
     "specs": {
@@ -7646,7 +7652,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~16 963 ₽",
     "url": "https://store.intego.ru/products/intego-videoregistrator-c-signaturnym-radar-detektorom-vx-1300s-4k-3-104426",
-    "market_url": "https://market.yandex.ru/cc/A4Y3ni",
+    "market_url": "https://market.yandex.ru/cc/Bppgxc",
     "photo": "https://avatars.mds.yandex.net/get-yastore/20459843/x7cr5kbwd7k9r8xv9gz6f6tg7fgt5hk9/orig",
     "image": "assets/devices/intego-vx-1300s-4k.webp",
     "specs": {
@@ -7684,7 +7690,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~15 932 ₽",
     "url": "https://store.intego.ru/products/videoregistrator-c-signaturnym-radar-detektorom-intego-vx-1300s-fhd-105958",
-    "market_url": "https://market.yandex.ru/cc/A4Y5rf",
+    "market_url": "https://market.yandex.ru/cc/Bppgnv",
     "photo": "https://avatars.mds.yandex.net/get-yastore/18104899/wff56zs6bfxns4pp4fgx9qdxk8nxzh4n/orig",
     "image": "assets/devices/intego-vx-1300s-fhd.webp",
     "specs": {
@@ -7758,7 +7764,7 @@ window.DEVICES = [
     "gps": "GPS + ГЛОНАСС",
     "price": "~14 754 ₽",
     "url": "https://store.intego.ru/products/videoregistrator-zerkalo-c-signaturnym-radar-detektorom-intego-vx-800mr-105943",
-    "market_url": "https://market.yandex.ru/cc/A4Y7Se",
+    "market_url": "https://market.yandex.ru/cc/BppgfM",
     "photo": "https://avatars.mds.yandex.net/get-yastore/20341920/zt6l48442kgq88gt24cgqxkqvxqcwwn4/orig",
     "image": "assets/devices/intego-vx-800mr.webp",
     "specs": {
@@ -10077,7 +10083,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~6 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-city-mirror/",
-    "market_url": "https://market.yandex.ru/cc/A4ZCEh",
+    "market_url": "https://market.yandex.ru/cc/Bppkrs",
     "photo": "",
     "image": "assets/devices/trendvision-city-mirror.webp",
     "specs": {
@@ -10121,7 +10127,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~7 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-prime-mirror/",
-    "market_url": "https://market.yandex.ru/cc/A4YpFf",
+    "market_url": "https://market.yandex.ru/cc/BppnFA",
     "photo": "",
     "image": "assets/devices/trendvision-prime-mirror.webp",
     "specs": {
@@ -10207,7 +10213,7 @@ window.DEVICES = [
     "gps": "нет",
     "price": "~8 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-mr-2k/",
-    "market_url": "https://market.yandex.ru/cc/A4WamD",
+    "market_url": "https://market.yandex.ru/cc/Bppnwq",
     "photo": "",
     "image": "assets/devices/trendvision-mr-2k.webp",
     "specs": {
@@ -12883,7 +12889,7 @@ window.DEVICES = [
     "gps": "встроенный GPS",
     "price": "~11 990 ₽",
     "url": "https://trendvision.ru/products/trendvision-online-sky-4g/",
-    "market_url": "https://market.yandex.ru/cc/A4Yk7C",
+    "market_url": "https://market.yandex.ru/cc/BppnYX",
     "photo": "https://trendvision.ru/uploads/xlarge_Online_4_G_skyverh_niz_ba7c3736b1.jpg",
     "image": "assets/devices/trendvision-online-sky-4g.webp",
     "specs": {
